@@ -1,0 +1,22 @@
+# Node modules (very large)
+node_modules
+
+# Logs
+npm-debug.log*
+
+# Git files
+.git
+.gitignore
+
+# Environment variables
+.env
+
+# Docker related
+Dockerfile
+.dockerignore
+
+# Optional build folders
+dist
+build
+coverage
+
